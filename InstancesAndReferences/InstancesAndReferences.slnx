@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../StaticNonStatic/StaticNonStatic.csproj" />
+  <Project Path="InstancesAndReferences/InstancesAndReferences.csproj" />
+</Solution>
